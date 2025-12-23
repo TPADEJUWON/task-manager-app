@@ -1,70 +1,125 @@
-# Getting Started with Create React App
+# 📝 Task Manager App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A modern, feature-rich task management application built with React. Organize your tasks, set priorities, and boost your productivity with an intuitive interface.
 
-## Available Scripts
+![React](https://img.shields.io/badge/React-18.x-blue?style=flat-square&logo=react)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-yellow?style=flat-square&logo=javascript)
+![TailwindCSS](https://img.shields.io/badge/TailwindCSS-3.x-38B2AC?style=flat-square&logo=tailwind-css)
 
-In the project directory, you can run:
+## ✨ Features
 
-### `npm start`
+- ✅ **Create, Edit, Delete Tasks** - Full CRUD functionality
+- 🎯 **Priority Levels** - High, Medium, Low priority tagging
+- 📝 **Rich Task Details** - Add descriptions to your tasks
+- 🔍 **Filter Tasks** - View All, Active, or Completed tasks
+- 💾 **Data Persistence** - Tasks saved in browser storage
+- 📊 **Statistics Dashboard** - Track total, active, and completed tasks
+- 🎨 **Modern UI** - Clean, responsive design with smooth animations
+- 📱 **Fully Responsive** - Works perfectly on all devices
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## 🚀 Demo
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+[Live Demo](#) - _Add your deployed link here_
 
-### `npm test`
+## 📸 Screenshots
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+_Add screenshots of your application here_
 
-### `npm run build`
+## 🛠️ Tech Stack
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+- **React** - Frontend library
+- **React Hooks** - State management (useState, useEffect)
+- **Tailwind CSS** - Styling
+- **Lucide React** - Icons
+- **LocalStorage API** - Data persistence
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## 📦 Installation
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+1. **Clone the repository**
 
-### `npm run eject`
+```bash
+git clone https://github.com/TPADEJUWON/task-manager-app.git
+cd task-manager-app
+```
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+2. **Install dependencies**
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+```bash
+npm install
+```
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+3. **Start the development server**
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+```bash
+npm start
+```
 
-## Learn More
+4. **Open your browser**
+   Navigate to `http://localhost:3000`
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## 📖 Usage
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+1. **Add a Task**: Enter task title and optional description, select priority, click "Add Task"
+2. **Edit a Task**: Click the edit icon, modify details, and save
+3. **Complete a Task**: Check the checkbox to mark as complete
+4. **Delete a Task**: Click the trash icon to remove
+5. **Filter Tasks**: Use the filter buttons to view different task states
 
-### Code Splitting
+## 🏗️ Project Structure
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+```
+task-manager-app/
+├── public/
+├── src/
+│   ├── App.js
+│   ├── index.js
+│   └── index.css
+├── package.json
+└── README.md
+```
 
-### Analyzing the Bundle Size
+## 🎯 Key Learning Points
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+This project demonstrates:
 
-### Making a Progressive Web App
+- React component architecture
+- State management with hooks
+- Event handling in React
+- Conditional rendering
+- Array manipulation (map, filter, sort)
+- LocalStorage integration
+- Responsive design principles
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+## 🔮 Future Enhancements
 
-### Advanced Configuration
+- [ ] Drag and drop task reordering
+- [ ] Due dates and reminders
+- [ ] Task categories/tags
+- [ ] Dark mode
+- [ ] Export tasks to CSV/JSON
+- [ ] Backend integration for cloud sync
+- [ ] User authentication
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+## 🤝 Contributing
 
-### Deployment
+Contributions are welcome! Feel free to open issues or submit pull requests.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+## 📄 License
 
-### `npm run build` fails to minify
+This project is open source and available under the [MIT License](LICENSE).
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## 👨‍💻 Author
+
+**Tosin Adejuwon**
+
+- GitHub: [@TPADEJUWON](https://github.com/TPADEJUWON)
+- Email: tosin0601@gmail.com
+
+## 🙏 Acknowledgments
+
+- Icons by [Lucide](https://lucide.dev)
+- Styled with [Tailwind CSS](https://tailwindcss.com)
+
+---
+
+⭐ If you found this project helpful, please give it a star!
