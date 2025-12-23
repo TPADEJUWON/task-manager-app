@@ -19,11 +19,11 @@ A modern, feature-rich task management application built with React. Organize yo
 
 ## 🚀 Demo
 
-[Live Demo](#) - _Add your deployed link here_
+[Live Demo](#) - https://task-manager-app-kaa7.vercel.app/
 
 ## 📸 Screenshots
 
-_Add screenshots of your application here_
+![alt text](image.png)
 
 ## 🛠️ Tech Stack
 
